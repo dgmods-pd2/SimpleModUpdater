@@ -1,0 +1,31 @@
+{
+  "blt_version": 2,
+  "name": "Simple Mod Updater [DG Fork]",
+  "description": "",
+  "author": "TdlQ\n    code maintenance by BangL\n    chinese translation by LR_Daring\n    spanish translation by Kilowide",
+  "image": "tdlq.dds",
+  "color": "0.52 1 0",
+  "contact": "https://github.com/dgmods-pd2/SimpleModUpdater",
+  "version": "34.1",
+  "priority": 10000,
+  "pre_hooks": [
+    {
+      "hook_id": "lib/entry",
+      "script_path": "lua/entry.lua"
+    }
+  ],
+  "hooks": [
+    {
+      "hook_id": "lib/managers/menumanagerpd2",
+      "script_path": "lua/menumanagerpd2.lua"
+    }
+  ],
+  "updates": [
+    {
+      "identifier": "SimpleModUpdater",
+      "host": {
+        "meta": "https://raw.githubusercontent.com/dgmods-pd2/SimpleModUpdater/main/updates/meta.json"
+      }
+    }
+  ]
+}
