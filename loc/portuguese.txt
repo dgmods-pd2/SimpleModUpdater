@@ -1,0 +1,16 @@
+{
+	"smu_x_mods_disabled" : "$x mods desativados",
+	"smu_already_downloaded_ready_to_install" : "Arquivo já baixado, pronto para instalar",
+	"smu_changelog_title" : "Notas da atualização de $mod_name",
+	"smu_changelog_close" : "Fechar",
+	"smu_autoinstall_mod_update" : "Instalação da nova atualização em andamento...",
+	"smu_autoinstall_mod_download_complete" : "Download concluído!\nClique aqui para ver as notas da atualização.",
+
+	"smu_options_menu_title" : "Simple Mod Updater",
+	"smu_options_menu_desc" : "",
+
+	"smu_options_auto_install_title" : "Instalação automática",
+	"smu_options_auto_install_desc" : "",
+	"smu_options_notify_about_disabled_mods_title" : "Notificar sobre mods desativados",
+	"smu_options_notify_about_disabled_mods_desc" : ""
+}
